@@ -1,4 +1,4 @@
-# Análise de Escopos no Spring Boot
+# Análise de Escopos no Spring Framework
 
 ## Sobre o projeto
 
